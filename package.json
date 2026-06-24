@@ -1,0 +1,62 @@
+{
+  "name": "ytnovel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multi-agent AI publishing platform that converts YouTube videos into KDP-ready books",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "lint:fix": "next lint --fix",
+    "format": "prettier --write .",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "trigger:dev": "npx trigger.dev@latest dev",
+    "db:migrate": "supabase db push",
+    "db:seed": "supabase db seed",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@clerk/nextjs": "^6.0.0",
+    "@google/generative-ai": "^0.21.0",
+    "@react-pdf/renderer": "^4.1.6",
+    "@stripe/stripe-js": "^4.0.0",
+    "@supabase/supabase-js": "^2.45.0",
+    "@trigger.dev/nextjs": "^3.3.0",
+    "@trigger.dev/sdk": "^3.3.0",
+    "clsx": "^2.1.1",
+    "framer-motion": "^11.0.0",
+    "next": "15.3.3",
+    "openai": "^4.65.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "stripe": "^16.0.0",
+    "tailwind-merge": "^2.5.0",
+    "youtube-transcript": "^1.2.1",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.5.0",
+    "@testing-library/react": "^16.0.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "^15.3.3",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "postcss": "^8.4.47",
+    "prettier": "^3.3.0",
+    "tailwindcss": "^3.4.14",
+    "ts-jest": "^29.2.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}
