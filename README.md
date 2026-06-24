@@ -166,11 +166,11 @@ graph TB
     end
 
     subgraph Agents["AI Agent Layer"]
-        L[transcript-fetcher.ts\nyoutube-transcript]
-        M[outliner-agent.ts\nGemini 2.5 Flash]
-        N[drafter-agent.ts\nGemini 2.5 Pro + OpenAI fallback]
-        O[humanizer-agent.ts\nPass 1: 30+ patterns\nPass 2: Gemini Flash LLM]
-        P[compiler-agent.ts\n@react-pdf/renderer]
+        L["transcript-fetcher.ts\nyoutube-transcript"]
+        M["outliner-agent.ts\nGemini 2.5 Flash"]
+        N["drafter-agent.ts\nGemini 2.5 Pro + OpenAI fallback"]
+        O["humanizer-agent.ts\nPass 1: 30+ patterns\nPass 2: Gemini Flash LLM"]
+        P["compiler-agent.ts\n@react-pdf/renderer"]
     end
 
     subgraph Storage["Data Layer"]
